@@ -2,7 +2,7 @@
 
 ### Desarrollo de Aplicaciones Web Avanzado | C24 Sección C-D
 
-**Alumno:** Ricardo Coello Palomino
+**Alumno:** Yamile Ochoa Marin
 
 ---
 
@@ -29,7 +29,7 @@ node -v
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/tu-usuario/my-first-project.git
+git clone https://github.com/YamileOchoa/lab09-aplicaciones-web.git
 
 # 2. Entrar al proyecto
 cd my-first-project
@@ -48,7 +48,7 @@ Abrir en el navegador: [http://localhost:3000](http://localhost:3000)
 ## 📁 Estructura del proyecto
 
 ```
-my-first-project/
+lab09-aplicaciones-web/
 ├── src/
 │   └── app/
 │       ├── page.tsx                        # 🏠 Página principal (navegación)
@@ -155,5 +155,5 @@ Aplicación completa usando la [OMDb API](https://www.omdbapi.com):
 
 ## 👨‍💻 Autor
 
-**Ricardo Coello Palomino**
+**Yamile Ochoa Marin**
 Desarrollo de Aplicaciones Web Avanzado — 2026-1
